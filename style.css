@@ -1,0 +1,21 @@
+.a{
+    background-color: rgb(223, 101, 101);
+    text-align: center;
+}
+.block1{
+    background-color: aqua;
+}
+.inline1{
+    
+    text-align: center;
+    margin: 400px;
+    border-bottom: 2px dashed red;
+    display: inline;
+    
+}
+/* .block2{
+    background-color: bisque;
+    text-align: center;
+    border-bottom: 3px dashed red;
+    display: inline;
+} */
